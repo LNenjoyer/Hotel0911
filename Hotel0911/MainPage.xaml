@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Hotel0911.MainPage">
+
+    <ScrollView>
+        <Grid ColumnDefinitions="*,*,*,*"
+              RowDefinitions="100,30,60,30,60,100">
+            <Image
+                Source="dotnet_bot.png"
+                HeightRequest="185"
+                Aspect="AspectFit"
+                SemanticProperties.Description="dot net bot in a hovercraft number nine" 
+                Grid.Row="0"
+                Grid.Column="0"
+                Grid.ColumnSpan="4"
+                />
+
+            <Label
+                Text="Miejsce wylotu"
+                Grid.Row="1"
+                Grid.Column="0"
+                Grid.ColumnSpan="2"/>
+            <Entry
+                x:Name="mw"
+                Grid.Row="2"
+                Grid.Column="0"
+                Grid.ColumnSpan="2"
+                />
+            <Label
+                Text="Data wylotu"
+                Grid.Row="3"
+                Grid.Column="0"/>
+            <DatePicker 
+                MinimumDate="11/09/2025"                         
+                MaximumDate="12/30/2025"                         
+                Date="11/09/2025"                         
+                x:Name="dpDate1"                         
+                DateSelected="onDateSelected1"                               
+                Grid.Row="4"                        
+                Grid.Column="0"/>
+            <Label
+                Text="Miejsce przylotu"
+                Grid.Row="1"
+                Grid.Column="2"
+                Grid.ColumnSpan="2"/>
+            <Entry
+                x:Name="mp"   
+                Grid.Row="2"
+                Grid.Column="2"
+                Grid.ColumnSpan="2"
+    />
+            <Label
+                Text="Data powrotu"
+                Grid.Row="3"
+                Grid.Column="1"/>
+            <DatePicker 
+                MinimumDate="11/09/2025"                         
+                MaximumDate="12/31/2025"                         
+                Date="11/09/2025"                          
+                x:Name="dpDate2"                         
+                DateSelected="onDateSelected2"                               
+                Grid.Row="4"                       
+                Grid.Column="1"/>
+            <Label
+                Text="pasażerowie"
+                Grid.Row="3"                       
+                Grid.Column="2"/>
+            <Entry
+                x:Name="num" 
+                Grid.Row="4"                       
+                Grid.Column="2"
+                />
+            <Label
+                Text="Szukaj"
+                Grid.Row="3"                       
+                Grid.Column="3"/>
+            <Button
+                Text="Szokaj" 
+                Clicked="OnCounterClicked"
+                HorizontalOptions="Fill" 
+                Grid.Row="4"                       
+                Grid.Column="3"/>
+            <Label
+                Text=""
+                x:Name="wynik"
+                Grid.Row="5"                       
+                Grid.Column="0"
+                Grid.ColumnSpan="4"/>
+        </Grid>
+    </ScrollView>
+
+</ContentPage>
